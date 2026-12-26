@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#c8e5f5"><title>MTC Studio · Tu mapa de viajes</title><meta name="description" content="Convierte tus viajes en un mapa animado y crea tu propio Reel gratis."><meta property="og:title" content="MTC Studio"><meta property="og:description" content="Crea tu mapa de viajes animado gratis."><link rel="apple-touch-icon" href="app-icon.png"><link rel="icon" href="mtc-studio.png" type="image/png"><link rel="stylesheet" href="style.css?v=12"><link rel="stylesheet" href="sky-background.css?v=1"></head>
+<body data-metal="petroleo"><header><div class="brand"><div class="brand-name"><span class="mtc-mark"><img src="mtc-studio.png" alt="MTC Studio"></span><small>EDICIÓN GRATUITA</small></div></div><a class="instagram-top" href="https://www.instagram.com/monyingermany/" target="_blank" rel="noopener noreferrer" aria-label="Seguir a Mony en Instagram, @monyingermany"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.8" r="1" fill="currentColor" stroke="none"/></svg><span>Sígueme</span></a><button id="help">Ayuda</button><button class="primary" id="export" disabled>Descargar video</button></header>
+<div class="sky-shell">
+<svg class="sky-clouds" viewBox="0 0 1200 230" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+ <g fill="#fff" opacity=".56">
+  <path d="M-70 90Q-38 49 12 65Q22 26 64 34Q82 5 124 29Q158 13 182 54Q214 49 242 86Q214 103 170 102H-65Z"/>
+  <path d="M875 37Q893 10 930 19Q960 -10 998 16Q1030 8 1055 35Q1092 26 1128 65H875Z" opacity=".65"/>
+  <path d="M1001 139Q1036 110 1071 123Q1095 87 1139 105Q1189 84 1210 142H1001Z" opacity=".68"/>
+ </g>
+ <path d="M0 199Q200 177 400 202T800 194T1200 201V230H0Z" fill="#ffffff" opacity=".40"/>
+</svg>
+<svg class="sky-flight sky-motion" viewBox="0 0 520 135" preserveAspectRatio="xMidYMin meet" aria-hidden="true">
+ <defs>
+  <g id="aircraft" class="sky-vehicle">
+   <path d="M-29 -2L-15 -4L-9 -21L-4 -21L-6 -4L10 -5Q25 -5 30 0Q25 5 10 5L-6 4L-4 21H-9L-15 4L-29 2L-35 9H-40L-36 0L-40 -9H-35Z" fill="#f3fbff"/>
+   <path class="sky-detail" d="M11 -2L20 -2M-22 0H4"/>
+  </g>
+ </defs>
+ <path d="M-55 106Q150 4 315 47T580 8" stroke="#7eaabd" stroke-width="1.25" fill="none" stroke-dasharray="3 7" opacity=".8"/>
+ <g>
+  <g transform="scale(.58)"><use href="#aircraft"/></g>
+  <animateMotion dur="22s" begin="-9s" repeatCount="indefinite" path="M-55 106Q150 4 315 47T580 8" rotate="auto"/>
+ </g>
+ <g opacity=".66">
+  <g transform="scale(.38)"><use href="#aircraft"/></g>
+  <animateMotion dur="29s" begin="-6s" repeatCount="indefinite" path="M-42 119Q158 81 304 91T566 58" rotate="auto"/>
+ </g>
+</svg>
+<button type="button" class="sky-switch" id="sky-switch" aria-pressed="false"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 3.5v9M10 3.5v9"/></svg><span>Pausar fondo</span></button>
+<section class="welcome"><div><p class="eyebrow">TU VIAJE, A TU MANERA</p><h1>De aquí <em>hasta allá.</em></h1><p>Elige tus destinos, anima el recorrido y guarda tu video para compartirlo. Mi pequeño regalo para quienes aman viajar.</p></div><div class="intro-steps"><span><b>1</b> Elige ciudades</span><span><b>2</b> Selecciona transporte</span><span><b>3</b> Descarga tu video</span></div></section>
+<div class="sky-corridor" aria-hidden="true">
+ <svg class="sky-motion" viewBox="0 0 300 69">
+  <path d="M-10 45Q60 28 120 40T310 35" class="sky-track"/>
+  <path d="M-10 49Q60 32 120 44T310 39" class="sky-track" opacity=".45"/>
+  <g>
+   <g transform="translate(-49,-14)" class="sky-vehicle">
+    <rect x="0" y="0" width="21" height="13" rx="3"/><rect x="25" y="0" width="29" height="13" rx="3"/>
+    <path d="M58 0h19a8 8 0 0 1 7 4l4 4v5H58Z"/>
+    <path d="M5 4h11m13 0h20m15 0h10m-53 4h4m29 0h4" class="sky-detail"/>
+    <g fill="#7293a0" stroke="none"><circle cx="6" cy="14" r="2"/><circle cx="16" cy="14" r="2"/><circle cx="31" cy="14" r="2"/><circle cx="49" cy="14" r="2"/><circle cx="64" cy="14" r="2"/><circle cx="80" cy="14" r="2"/></g>
+   </g>
+   <animateMotion dur="24s" begin="-8s" repeatCount="indefinite" path="M-70 46Q60 28 120 40T370 35" rotate="auto"/>
+  </g>
+ </svg>
+ <svg class="sky-motion" viewBox="0 0 300 69">
+  <path d="M-10 39Q68 25 139 40T310 32" class="sky-track" stroke-dasharray="5 6"/>
+  <path d="M-10 44Q68 30 139 45T310 37" class="sky-track" opacity=".42"/>
+  <g><g transform="translate(-23,-19)" class="sky-vehicle">
+   <path d="M-3 15v-5q0-3 6-4l8-2 7-10h18l9 10 9 2q4 1 4 5v4H-3Z"/><path d="M15 4l5-7h14l6 7Z" fill="#b9dae8" stroke-width="1.2"/>
+   <circle cx="10" cy="16" r="5" fill="#648a98"/><circle cx="45" cy="16" r="5" fill="#648a98"/>
+   <circle cx="10" cy="16" r="2" fill="#eaf4f8" stroke="none"/><circle cx="45" cy="16" r="2" fill="#eaf4f8" stroke="none"/>
+  </g><animateMotion dur="19s" begin="-9s" repeatCount="indefinite" path="M-55 40Q68 25 139 40T360 32" rotate="auto"/></g>
+ </svg>
+ <svg class="sky-motion" viewBox="0 0 300 69">
+  <path d="M-10 46Q18 40 46 46T102 46T158 46T214 46T270 46T310 44" class="sky-track"/>
+  <path d="M-10 53Q18 47 46 53T102 53T158 53T214 53T270 53T310 51" class="sky-track" opacity=".46"/>
+  <g><g transform="translate(-31,-22)" class="sky-vehicle">
+   <path d="M-7 12H76L64 24H4Z" fill="#e7f4fa"/><path d="M7 12V2H53l8 10M16 2v-8h14l7 8M38 2v-6h8v6" fill="#f7fcff"/>
+   <path d="M13 6h5m5 0h5m5 0h5m5 0h5m-38 11h49" class="sky-detail"/>
+  </g><animateMotion dur="28s" begin="-9s" repeatCount="indefinite" path="M-70 43Q60 39 150 44T370 42" rotate="auto"/></g>
+ </svg>
+</div>
+</div>
+
+<main><section class="stage" aria-label="Vista previa"><div class="preview-top"><span>VISTA PREVIA</span><small id="previewlabel">9:16 · 720 × 1280</small></div><div class="screen"><canvas width="720" height="1280" id="movie" aria-label="Mapa de viajes animado"></canvas></div><div class="player"><button id="play" aria-label="Reproducir" disabled>▶</button><small id="time">0:00</small><input type="range" min="0" max="1" step=".001" value="0" id="seek" aria-label="Posición"><small id="end">0:00</small></div><span class="save-status" id="status" role="status" aria-live="polite">Cargando el mapa…</span></section>
+<section class="controls"><div class="section-title"><h2>Tu itinerario</h2><span class="tag">Edita el ejemplo</span></div><p class="hint">Toca una ciudad para cambiarla. Añade tantos destinos como necesites y elige cómo llegaste a cada lugar.</p><div id="itinerary"></div><hr><h2>Personaliza</h2><label for="title">Título del video</label><input id="title" maxlength="36" value="Mi viaje"><label for="style">Estilo</label><select id="style"><option value="route">Mapa animado</option><option value="postcards">Mapa con postales</option></select><label for="format">Formato</label><select id="format"><option value="vertical">Vertical 9:16 · Reels / Shorts</option><option value="wide">Horizontal 16:9 · YouTube</option></select><label for="speed">Duración por tramo</label><select id="speed"><option value="1">1 segundo</option><option selected value="2">2 segundos</option><option value="3">3 segundos</option><option value="4">4 segundos</option></select><label>Color del título</label><div id="colors"></div><div class="download-area"><button id="export2" disabled class="primary">Descargar mi video</button><p class="hint">El video se exporta sin música. Puedes añadirla desde Instagram. El mapa es ilustrativo, no una ruta de navegación.</p><button id="resetproject" class="link">Empezar un nuevo proyecto</button></div></section></main>
+<footer><div><b class="footer-brand"><span class="mtc-mark"><img src="mtc-studio.png" alt="MTC Studio"></span></b><p>Hecho para compartir recuerdos de viaje. Si lo usas, etiquétame en Instagram para que pueda ver tu video.</p><a class="instagram-cta" href="https://www.instagram.com/monyingermany/" target="_blank" rel="noopener noreferrer">Sígueme en Instagram · @monyingermany</a></div><p>Tu proyecto y tus fotos se conservan en este navegador; no se suben a un servidor de la app. El enlace se puede compartir. <br>Mapas: NASA Blue Marble y <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> · Ciudades adaptadas de <a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a> (<a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>). <a href="flags-license.txt">Créditos de banderas</a>.</p></footer>
+<dialog id="modal"><button id="close" aria-label="Cerrar">×</button><h2 id="heading"></h2><div id="content"></div></dialog>
+<script src="app.js?v=8" defer></script><script src="sky-background.js?v=1" defer></script></body></html>
